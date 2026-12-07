@@ -1,0 +1,21 @@
+/* оформляет сетку каталога и изображения товаров. */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+  gap: 20px;
+}
+.product-visual {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: contain;
+  background: #fff;
+}
+.product-visual-detail {
+  max-width: 420px;
+  aspect-ratio: 1;
+  border-radius: 10px;
+}
+header a.active {
+  background: rgba(255, 255, 255, 0.2);
+}

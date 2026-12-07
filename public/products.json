@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Кофемашина Barista Home",
+    "category": "kitchen",
+    "price": 19990,
+    "rating": 4.7,
+    "isAvailable": true,
+    "description": "Кофемашина для приготовления эспрессо и капучино дома.",
+    "image": "product-images/coffee-machine.webp"
+  },
+  {
+    "id": 2,
+    "title": "Электрический чайник SmartHeat",
+    "category": "kitchen",
+    "price": 3490,
+    "rating": 4.5,
+    "isAvailable": true,
+    "description": "Чайник с регулировкой температуры.",
+    "image": "product-images/kettle.webp"
+  },
+  {
+    "id": 3,
+    "title": "Робот-пылесос CleanBot",
+    "category": "home",
+    "price": 24990,
+    "rating": 4.8,
+    "isAvailable": true,
+    "description": "Автоматическая уборка пола.",
+    "image": "product-images/robot-vacuum.webp"
+  },
+  {
+    "id": 4,
+    "title": "Блендер MixPro",
+    "category": "kitchen",
+    "price": 4990,
+    "rating": 4.6,
+    "isAvailable": true,
+    "description": "Для смузи и супов.",
+    "image": "product-images/blender.webp"
+  },
+  {
+    "id": 5,
+    "title": "Увлажнитель AirHome",
+    "category": "home",
+    "price": 5990,
+    "rating": 4.4,
+    "isAvailable": true,
+    "description": "Увлажнение воздуха в комнате.",
+    "image": "product-images/humidifier.webp"
+  },
+  {
+    "id": 6,
+    "title": "Настольная лампа Light",
+    "category": "home",
+    "price": 2290,
+    "rating": 4.3,
+    "isAvailable": false,
+    "description": "Лампа с регулировкой яркости.",
+    "image": "product-images/desk-lamp.webp"
+  },
+  {
+    "id": 7,
+    "title": "Наушники Sound",
+    "category": "electronics",
+    "price": 6990,
+    "rating": 4.7,
+    "isAvailable": true,
+    "description": "Беспроводные наушники.",
+    "image": "product-images/headphones.webp"
+  },
+  {
+    "id": 8,
+    "title": "Колонка Mini",
+    "category": "electronics",
+    "price": 3990,
+    "rating": 4.5,
+    "isAvailable": true,
+    "description": "Компактная Bluetooth-колонка.",
+    "image": "product-images/speaker.webp"
+  },
+  {
+    "id": 9,
+    "title": "Весы Kitchen",
+    "category": "kitchen",
+    "price": 1490,
+    "rating": 4.2,
+    "isAvailable": true,
+    "description": "Электронные кухонные весы.",
+    "image": "product-images/kitchen-scale.webp"
+  }
+]
