@@ -9,7 +9,7 @@ export default function Footer() {
       sx={{bgcolor: 'background.paper', borderTop: 1, borderColor: 'divider'}}
     >
       <Container maxWidth="lg" sx={{py: 3}}>
-        <Typography fontWeight={600}>Home Shop</Typography>
+        <Typography fontWeight={600}>ForCats</Typography>
         <Typography variant="body2" color="text.secondary">
           Учебный интернет-магазин · КР №5
         </Typography>

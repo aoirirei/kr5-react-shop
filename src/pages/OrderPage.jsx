@@ -10,7 +10,7 @@ export default function OrderPage() {
   // берём тему заявки из адреса, если пользователь пришёл со страницы товара или из корзины
   const [params] = useSearchParams();
   const subject = params.get('subject');
-  const [draft, setDraft] = useStoredState('home-order', emptyForm);
+  const [draft, setDraft] = useStoredState('forcats-order', emptyForm);
   const [submitted, setSubmitted] = useState(false),
     [busy, setBusy] = useState(false),
     [success, setSuccess] = useState(''),

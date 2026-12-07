@@ -1,92 +1,102 @@
 [
   {
     "id": 1,
-    "title": "Кофемашина Barista Home",
-    "category": "kitchen",
-    "price": 19990,
-    "rating": 4.7,
+    "title": "Корм для взрослых кошек",
+    "category": "food",
+    "price": 1000,
+    "rating": 4.9,
     "isAvailable": true,
-    "description": "Кофемашина для приготовления эспрессо и капучино дома.",
-    "image": "product-images/coffee-machine.webp"
+    "description": "Сбалансированный сухой корм для взрослых кошек на каждый день.",
+    "image": "product-images/photo1-640.webp"
   },
   {
     "id": 2,
-    "title": "Электрический чайник SmartHeat",
-    "category": "kitchen",
-    "price": 3490,
-    "rating": 4.5,
+    "title": "Корм для котят",
+    "category": "food",
+    "price": 1500,
+    "rating": 4.8,
     "isAvailable": true,
-    "description": "Чайник с регулировкой температуры.",
-    "image": "product-images/kettle.webp"
+    "description": "Питательный корм для котят с витаминами и минералами.",
+    "image": "product-images/photo2-640.webp"
   },
   {
     "id": 3,
-    "title": "Робот-пылесос CleanBot",
-    "category": "home",
-    "price": 24990,
-    "rating": 4.8,
+    "title": "Когтеточка",
+    "category": "accessories",
+    "price": 2000,
+    "rating": 4.7,
     "isAvailable": true,
-    "description": "Автоматическая уборка пола.",
-    "image": "product-images/robot-vacuum.webp"
+    "description": "Устойчивая когтеточка для ухода за когтями и игр.",
+    "image": "product-images/photo3-640.webp"
   },
   {
     "id": 4,
-    "title": "Блендер MixPro",
-    "category": "kitchen",
-    "price": 4990,
+    "title": "Лоток для кошек",
+    "category": "care",
+    "price": 2500,
     "rating": 4.6,
     "isAvailable": true,
-    "description": "Для смузи и супов.",
-    "image": "product-images/blender.webp"
+    "description": "Удобный лоток с высокими бортиками для чистоты дома.",
+    "image": "product-images/photo4-640.webp"
   },
   {
     "id": 5,
-    "title": "Увлажнитель AirHome",
-    "category": "home",
-    "price": 5990,
-    "rating": 4.4,
+    "title": "Керамические мисочки",
+    "category": "accessories",
+    "price": 3000,
+    "rating": 4.9,
     "isAvailable": true,
-    "description": "Увлажнение воздуха в комнате.",
-    "image": "product-images/humidifier.webp"
+    "description": "Набор керамических мисок для корма и воды.",
+    "image": "product-images/photo5-640.webp"
   },
   {
     "id": 6,
-    "title": "Настольная лампа Light",
-    "category": "home",
-    "price": 2290,
-    "rating": 4.3,
-    "isAvailable": false,
-    "description": "Лампа с регулировкой яркости.",
-    "image": "product-images/desk-lamp.webp"
+    "title": "Мячик с колокольчиком",
+    "category": "toys",
+    "price": 390,
+    "rating": 4.5,
+    "isAvailable": true,
+    "description": "Лёгкий мячик, который понравится активному питомцу.",
+    "image": "product-images/toy-ball.jpg"
   },
   {
     "id": 7,
-    "title": "Наушники Sound",
-    "category": "electronics",
-    "price": 6990,
-    "rating": 4.7,
+    "title": "Мягкая лежанка",
+    "category": "accessories",
+    "price": 1890,
+    "rating": 4.8,
     "isAvailable": true,
-    "description": "Беспроводные наушники.",
-    "image": "product-images/headphones.webp"
+    "description": "Уютная лежанка с мягкими бортиками для отдыха.",
+    "image": "product-images/bed.jpg"
   },
   {
     "id": 8,
-    "title": "Колонка Mini",
-    "category": "electronics",
-    "price": 3990,
-    "rating": 4.5,
+    "title": "Игрушка-удочка",
+    "category": "toys",
+    "price": 650,
+    "rating": 4.7,
     "isAvailable": true,
-    "description": "Компактная Bluetooth-колонка.",
-    "image": "product-images/speaker.webp"
+    "description": "Игрушка для совместных игр с кошкой.",
+    "image": "product-images/wand.jpg"
   },
   {
     "id": 9,
-    "title": "Весы Kitchen",
-    "category": "kitchen",
-    "price": 1490,
-    "rating": 4.2,
+    "title": "Переноска для кошек",
+    "category": "accessories",
+    "price": 3490,
+    "rating": 4.6,
+    "isAvailable": false,
+    "description": "Просторная переноска с вентиляционными отверстиями.",
+    "image": "product-images/carrier.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Щётка для шерсти",
+    "category": "care",
+    "price": 790,
+    "rating": 4.5,
     "isAvailable": true,
-    "description": "Электронные кухонные весы.",
-    "image": "product-images/kitchen-scale.webp"
+    "description": "Щётка для бережного вычёсывания шерсти.",
+    "image": "product-images/brush.jpg"
   }
 ]

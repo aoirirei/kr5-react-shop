@@ -17,7 +17,7 @@ import useStoredState from '../hooks/useStoredState.js';
 
 export default function ProductReviews({productId}) {
   // для каждого товара используем отдельный ключ в localStorage
-  const [submitted, setSubmitted] = useStoredState(`home-reviews-${productId}`, []);
+  const [submitted, setSubmitted] = useStoredState(`forcats-reviews-${productId}`, []);
   const [rating, setRating] = useState(0);
   const [ratingError, setRatingError] = useState(false);
   // показываем исходные отзывы и отзывы из браузера в одном списке

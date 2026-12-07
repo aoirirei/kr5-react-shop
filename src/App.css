@@ -8,8 +8,8 @@
   display: block;
   width: 100%;
   aspect-ratio: 3/2;
-  object-fit: contain;
-  background: #fff;
+  object-fit: cover;
+  background: var(--product-image-background);
 }
 .product-visual-detail {
   max-width: 420px;

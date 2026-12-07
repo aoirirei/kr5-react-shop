@@ -56,8 +56,8 @@ export default function CartPage({items, setItems, promo, setPromo}) {
                         loading="lazy"
                         sx={{
                           flexShrink: 0,
-                          objectFit: 'contain',
-                          bgcolor: '#fff',
+                          objectFit: 'cover',
+                          bgcolor: 'var(--product-image-background)',
                           borderRadius: 1,
                         }}
                       />

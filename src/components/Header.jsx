@@ -29,7 +29,7 @@ export default function Header({count, mode, onTheme}) {
         }}
       >
         <Typography variant="h6" sx={{mr: {md: 2}}}>
-          Home Shop
+          ForCats
         </Typography>
         <IconButton
           color="inherit"

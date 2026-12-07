@@ -16,7 +16,15 @@ import {categories, formatPrice} from '../utils/productUtils.js';
 export default function ProductCard({product, onFavorite, favorite, ...cart}) {
   // выводим фото, данные товара и действия на карточке
   return (
-    <Card variant="outlined" sx={{display: 'flex', flexDirection: 'column', height: '100%'}}>
+    <Card
+      variant="outlined"
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        height: '100%',
+        bgcolor: (theme) => (theme.palette.mode === 'light' ? '#fcecf5' : 'background.paper'),
+      }}
+    >
       {product.image && (
         <img
           className="product-visual"

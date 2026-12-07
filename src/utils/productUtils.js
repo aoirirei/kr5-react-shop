@@ -1,4 +1,9 @@
-export const categories = {kitchen: 'Кухня', home: 'Дом', electronics: 'Электроника'};
+export const categories = {
+  food: 'Корм',
+  accessories: 'Аксессуары',
+  care: 'Уход',
+  toys: 'Игрушки',
+};
 export const formatPrice = (value) =>
   new Intl.NumberFormat('ru-RU', {
     style: 'currency',

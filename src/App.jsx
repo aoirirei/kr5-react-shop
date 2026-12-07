@@ -17,10 +17,10 @@ import {makeTheme} from './theme/muiTheme.js';
 import './App.css';
 export default function App() {
   // корзина, избранное, тема и промокод сохраняются в браузере
-  const [items, setItems] = useStoredState('home-cart', []),
-    [favorites, setFavorites] = useStoredState('home-favorites', []),
-    [mode, setMode] = useStoredState('home-theme', 'light'),
-    [promo, setPromo] = useStoredState('home-promo', '');
+  const [items, setItems] = useStoredState('forcats-cart', []),
+    [favorites, setFavorites] = useStoredState('forcats-favorites', []),
+    [mode, setMode] = useStoredState('forcats-theme', 'light'),
+    [promo, setPromo] = useStoredState('forcats-promo', '');
   const [notice, setNotice] = useState('');
   // добавляем товар и показываем уведомление при первом добавлении
   function onAdd(p) {
